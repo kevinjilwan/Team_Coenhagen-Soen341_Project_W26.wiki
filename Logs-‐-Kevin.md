@@ -7,4 +7,4 @@ February 4, 2026 - Setting-up/linking the database: 30 mins <br>
 February 5, 2026 - Creating Account and Preferences page: 2 hours <br>
 February 3/4/5, 2026 - Total time reviewing PR's during sprint 1: 1 hour <br>
 
-**Total time (Srint 1): 7h 45mins**
+**Total time (Sprint 1): 7h 45mins**
