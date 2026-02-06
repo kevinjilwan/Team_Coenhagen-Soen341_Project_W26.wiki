@@ -1,0 +1,3 @@
+- February 3 2026: I worked on the side-panel, adding the home, account and settings menu items and ensuring that there is no ui distortions. Also ensured that the side-panel remained globally after switching to another page as well as do some debugging. -3 hours
+
+-February 4 2026: Changed the header by making it global, same as the side-panel so it remains when changing pages and ensure layout remained the same. -1 hour
