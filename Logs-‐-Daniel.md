@@ -1,7 +1,15 @@
-Daniel Hanna (40312879):
+Sprint 1:
 
-2026-02-20 _ 30m _ Establishing on Sprint 2's task and revisiting Sprint 1's backlog
-2026-02-21 _ 1h00 _ Research on searchbar/filters
-2026-02-24 _ 5h00 _ Meeting with Mohammed, work on create recipes and side panel
-2026-02-25 _ 1h30 _ Make side panel collapsable
-2026-02-26 _ 45m _ Sprint daily meet on
+January 30, 2026 - Initial meeting with the team: 1 hour 40 minutes 
+February 2, 2026 - Meeting 2 with the team: 1 hour 20 minutes 
+February 4, 2026 - Setting-up/linking the database: 30 mins 
+February 5, 2026 - Creating Account and Preferences page: 2 hours
+
+
+Sprint 2:
+
+February 20, 2026 - Establishing on Sprint 2's task and revisiting Sprint 1's backlog: 30m
+February 21, 2026 - Research on searchbar/filters: 1h00
+February 24, 2026 - Meeting with Mohammed, work on create recipes and side panel: 5h00
+February 25, 2026 - Make side panel collapsable: 1h30
+February 26, 2026 - Sprint daily meet on: 45m
