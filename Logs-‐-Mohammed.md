@@ -6,7 +6,7 @@ February 2, 2026 - 60 minutes - work with Jaques to add user stories and write d
 February 4, 2026 - 60 minutes - Sprint 1 Google Doc as well as changing the logo<br>
 Total: 5.5 Hours<br>
 Sprint 2 <br>
-February 20, 2026 - 1.5 hours - Team meeting 1 <br> 
-February 24, 2026 - 4 hours - Meeting with Daniel to finish all assigned task<br>
-February 26, 2026 - 1 hour -  Team meeting 2 ( I showed my work , team had a longer meeting) <br>
-Total: 6.5 hours
+February 20, 2026 - 1 hours - Team meeting 1 <br> 
+February 24, 2026 - 5 hours - Meeting with Daniel to finish all assigned task<br>
+February 26, 2026 - 0.75 hour -  Team meeting 2 ( I showed my work , team had a longer meeting) <br>
+Total: 6.75 hours
