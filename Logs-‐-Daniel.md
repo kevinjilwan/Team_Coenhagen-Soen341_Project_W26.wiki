@@ -13,3 +13,10 @@ Sprint 2:
 * February 24, 2026 - Meeting with Mohammed, work on create recipes and side panel: 5h00
 * February 25, 2026 - Make side panel collapsable: 1h30
 * February 26, 2026 - Sprint daily meet on: 45m
+
+Sprint 3:
+
+* March 20, 2026 - Reviewing Sprint 3 Task and Progression: 30m
+* March 24, 2026 - Sprint Daily meeting: Checking the progression of tasks: 1h00
+* March 24, 2026 - Working on the Style, Header/NavBar and the Weekly Meal Plan: 5h00
+* March 25, 2026 - Working on the Style, Header/NavBar and the Weekly Meal Plan: 2h00
