@@ -16,3 +16,9 @@ February 26, 2026 - Meeting 2 with the team: 45 mins <br>
 February 26, 2026 - Implement "Delete Recipe" API endpoint: 45mins <br>
 February 26, 2026 - Implement "Delete Recipe" button with confirmation modal: 1h <br>
 February 26/4/5, 2026 - Total time reviewing PR's during sprint 1: 1 hour <br>
+
+## Sprint 3:
+March 20, 2026 - Reviewing Sprint 3 Task and Progression: 30m <br>
+March 24, 2026 - Sprint Daily meeting: Checking the progression of tasks: 1h00 <br>
+March 24, 2026 - Working on the Style, Header/NavBar and the Weekly Meal Plan: 5h00 <br>
+March 25, 2026 - Working on the Style, Header/NavBar and the Weekly Meal Plan: 2h00 <br>
