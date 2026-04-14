@@ -20,3 +20,6 @@ Sprint 3:
 * March 24, 2026 - Sprint Daily meeting: Checking the progression of tasks: 1h00
 * March 24, 2026 - Working on the Style, Header/NavBar and the Weekly Meal Plan: 5h00
 * March 25, 2026 - Working on the Style, Header/NavBar and the Weekly Meal Plan: 2h00
+
+Sprint 4:
+* Avril 12, 2026 - Bugfixing: 3h00
