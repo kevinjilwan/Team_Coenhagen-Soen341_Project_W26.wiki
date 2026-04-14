@@ -27,3 +27,11 @@ March 24, 2026 - Working on the Style, Header/NavBar and the Weekly Meal Plan: 3
 March 25, 2026 - Working on the Style, Header/NavBar and the Weekly Meal Plan: 2h00 <br>
 
 **Total time (Sprint 3): 6h 30mins**
+
+## Sprint 4
+April 8, 2026 - Reviewing Sprint 4 Task and Progression: 30m <br>
+April 10, 2026 - Sprint Daily meeting: Checking the progression of tasks: 1h00 <br>
+April 13, 2026 - Working on aesthethic 2h00 <br>
+April 13, 2026 - Fixing bugs 2h00 <br>
+
+**Total time (Sprint 3): 5h 30mins**
